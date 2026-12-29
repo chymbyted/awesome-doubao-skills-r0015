@@ -8,3 +8,11 @@ Third-party skill listings
 [Skill 仓库](https://github.com/chymbyted/skill-r0015-p12)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0015-p12/releases/latest/download/skill.zip)
+
+## docx
+
+Create, read, and edit Word documents (.docx/.dotx): professional formatting, tables, comments, tracked changes, and PDF preview.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0015-p28)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0015-p28/releases/latest/download/skill.zip)
