@@ -10,8 +10,8 @@ Internal communications writing resources (3P updates, newsletters, FAQs, leader
 [安装 Skill](https://github.com/chymbyted/skill-r0015-p69/releases/latest/download/skill.zip)
 ## docx
 
-Anthropic Word document skill: create, edit, and validate .docx reports with bundled OOXML helpers and validators.
+Word (.docx) 文档的创建、编辑与校验：按 docx-js / OOXML 方法生成正式文档，支持修订、批注与版式检查。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0015-p93)
+[Skill 仓库](https://github.com/chymbyted/skill-r0015-p116)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0015-p93/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0015-p116/releases/latest/download/skill.zip)
