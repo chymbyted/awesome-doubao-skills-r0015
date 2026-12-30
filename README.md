@@ -15,3 +15,11 @@ Word (.docx) 文档的创建、编辑与校验：按 docx-js / OOXML 方法生�
 [Skill 仓库](https://github.com/chymbyted/skill-r0015-p116)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0015-p116/releases/latest/download/skill.zip)
+
+## payment-review-kit
+
+付款申请复核工作流：按使用单位的付款复核管理办法逐条核对付款申请明细，输出 APPROVE/HOLD 结论文件并生成付款批次
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0015-p159)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0015-p159/releases/latest/download/skill.zip)
