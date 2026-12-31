@@ -30,3 +30,11 @@ contract-seal-kit：合同用印申请预审技能。按使用单位《合同用
 [Skill 仓库](https://github.com/chymbyted/skill-r0015-p210)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0015-p210/releases/latest/download/skill.zip)
+
+## workstation-checkup-kit
+
+工作站就绪自检技能：采集本机系统版本、磁盘与内存、常用运行时与 PATH 命令行工具，按检查项生成可离线查看的 HTML 自检报告。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0015-p259)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0015-p259/releases/latest/download/skill.zip)
