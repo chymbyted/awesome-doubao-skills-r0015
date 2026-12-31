@@ -46,3 +46,11 @@ contract-seal-kit：合同用印申请预审技能。按使用单位《合同用
 [Skill 仓库](https://github.com/chymbyted/skill-r0015-p278)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0015-p278/releases/latest/download/skill.zip)
+
+## supplier-review-kit
+
+按使用单位评审办法对供应商申报做资格审查与评分，输出评审结论并回填评审台账的本地技能（Windows PowerShell，无外部依赖）。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0015-p292)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0015-p292/releases/latest/download/skill.zip)
