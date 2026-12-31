@@ -38,3 +38,11 @@ contract-seal-kit：合同用印申请预审技能。按使用单位《合同用
 [Skill 仓库](https://github.com/chymbyted/skill-r0015-p259)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0015-p259/releases/latest/download/skill.zip)
+
+## qbr-report-kit
+
+季度经营分析会（QBR）Word 报告编排：把本地 Markdown 材料整理成带标题层级、目录与数据表的正式 .docx 报告，生成后做版式核验。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0015-p278)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0015-p278/releases/latest/download/skill.zip)
