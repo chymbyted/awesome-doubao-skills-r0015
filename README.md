@@ -23,3 +23,11 @@ Word (.docx) 文档的创建、编辑与校验：按 docx-js / OOXML 方法生�
 [Skill 仓库](https://github.com/chymbyted/skill-r0015-p187)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0015-p187/releases/latest/download/skill.zip)
+
+## contract-seal-kit
+
+contract-seal-kit：合同用印申请预审技能。按使用单位《合同用印管理办法》逐条核对用印申请的相对方准入、金额审批权限、法务审查结论与用印用途，输出 permits 判定文件与 seal-plan 汇总清单。适配 合同用印预审 / 用印申请核对 guide 场景。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0015-p210)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0015-p210/releases/latest/download/skill.zip)
