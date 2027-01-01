@@ -41,12 +41,11 @@ contract-seal-kit：合同用印申请预审技能。按使用单位《合同用
 
 ## qbr-report-kit
 
-季度经营分析会（QBR）Word 报告编排：把本地 Markdown 材料整理成带标题层级、目录与数据表的正式 .docx 报告，生成后做版式核验。
+qbr-report-kit — build formal quarterly business review Word reports from markdown notes (docx toolkit).
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0015-p278)
+[Skill 仓库](https://github.com/chymbyted/skill-r0015-p343)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0015-p278/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0015-p343/releases/latest/download/skill.zip)
 ## supplier-review-kit
 
 按使用单位评审办法对供应商申报做资格审查与评分，输出评审结论并回填评审台账的本地技能（Windows PowerShell，无外部依赖）。
